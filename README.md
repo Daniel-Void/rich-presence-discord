@@ -91,21 +91,27 @@ Mudou o `config.js`? Pare o programa e rode de novo.
 ## Se não funcionar
 
 **"Não achei o Discord aberto neste computador"**
+
 Abra o Discord de computador. O programa tenta de novo sozinho a cada 15 segundos. No Windows, se o Discord estiver aberto como administrador, abra os dois do mesmo jeito.
 
 **"O Discord não aceitou"**
+
 Quase sempre é o ID errado. Copie de novo o **Application ID** do passo 2.
 
 **"Tem algo fora do lugar no config.js"**
+
 Olhe a linha que a mensagem indica e a de cima. Costuma ser uma vírgula ou uma aspa faltando.
 
 **Apareceu "Pronto!", mas não vejo nada no perfil**
+
 No Discord, clique na engrenagem ao lado do seu nome, abra **Compartilhamento de atividades** e ligue a opção de compartilhar a sua atividade. Se some só num servidor, clique com o botão direito no nome dele, abra a configuração de privacidade e veja o status de atividade.
 
 **Não vejo os meus botões**
+
 É assim mesmo: o Discord só mostra os botões pras outras pessoas. Peça pra alguém olhar o seu perfil.
 
 **A imagem não aparece**
+
 Confira se o nome no `config.js` está igual ao do **Art Assets**. Se você acabou de enviar, espere um pouco e rode de novo.
 
 ## Como funciona por dentro
