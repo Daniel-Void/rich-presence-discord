@@ -1,0 +1,2 @@
+# O Windows precisa das quebras de linha dele no .bat, então o Git não mexe neste arquivo.
+*.bat -text

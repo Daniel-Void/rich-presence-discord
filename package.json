@@ -1,12 +1,20 @@
 {
-  "name": "aether-rich-presence",
-  "version": "1.0.0",
-  "description": "Rich Presence 24h na nuvem",
+  "name": "rich-presence-discord",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Rich Presence do Discord pelo jeito oficial, sem token, configurado em um arquivo só",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "test": "node --test testes/*.test.js"
   },
-  "dependencies": {
-    "discord.js-selfbot-v13": "^3.4.5"
-  }
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daniel-Void/rich-presence-discord.git"
+  },
+  "author": "Daniel-Void",
+  "license": "MIT"
 }

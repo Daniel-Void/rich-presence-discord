@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-labelledby="t d" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif">
+  <title id="t">Onde cada campo do config.js aparece no perfil</title>
+  <desc id="d">Desenho de um cartão de atividade. À direita, o nome de cada campo do config.js apontando para o lugar onde ele aparece.</desc>
+  <rect width="860" height="400" rx="16" fill="#15161a"/>
+
+  <!-- cartão -->
+  <rect x="32" y="40" width="420" height="320" rx="14" fill="#24262d"/>
+  <text x="56" y="76" fill="#b9bcc6" font-size="14" font-weight="600">Jogando</text>
+
+  <rect x="56" y="98" width="112" height="112" rx="12" fill="#4a5bd4"/>
+  <path d="M56 186 L92 146 L118 174 L136 156 L168 190 V198 A12 12 0 0 1 156 210 H68 A12 12 0 0 1 56 198 Z" fill="#8f9bf0"/>
+  <circle cx="138" cy="126" r="10" fill="#e9ecff"/>
+  <circle cx="162" cy="204" r="22" fill="#24262d"/>
+  <circle cx="162" cy="204" r="17" fill="#3fae7a"/>
+
+  <text x="196" y="120" fill="#ffffff" font-size="18" font-weight="700">Nome do seu app</text>
+  <text x="196" y="147" fill="#dcdee5" font-size="15">Montando meu setup</text>
+  <text x="196" y="172" fill="#dcdee5" font-size="15">Volto já (1 de 4)</text>
+  <text x="196" y="197" fill="#6fd3a2" font-size="15">12:34</text>
+
+  <rect x="56" y="244" width="372" height="40" rx="8" fill="#3a3d47"/>
+  <text x="242" y="269" fill="#ffffff" font-size="15" text-anchor="middle">Meu site</text>
+  <rect x="56" y="294" width="372" height="40" rx="8" fill="#3a3d47"/>
+  <text x="242" y="319" fill="#ffffff" font-size="15" text-anchor="middle">Meu GitHub</text>
+
+  <!-- ligações -->
+  <g stroke="#7d8290" stroke-width="1.5" fill="none">
+    <path d="M124 71 H520"/>
+    <path d="M368 114 H520"/>
+    <path d="M364 142 H520"/>
+    <path d="M320 167 L460 167 L484 170 H520"/>
+    <path d="M242 192 L460 192 L484 198 H520"/>
+    <path d="M112 210 V234 H484 L504 254 H520"/>
+    <path d="M179 204 L200 224 H520"/>
+    <path d="M428 289 H520"/>
+  </g>
+  <g fill="#7d8290">
+    <circle cx="124" cy="71" r="3"/><circle cx="368" cy="114" r="3"/><circle cx="364" cy="142" r="3"/>
+    <circle cx="320" cy="167" r="3"/><circle cx="242" cy="192" r="3"/><circle cx="112" cy="210" r="3"/>
+    <circle cx="179" cy="204" r="3"/><circle cx="428" cy="289" r="3"/>
+  </g>
+
+  <!-- nomes dos campos -->
+  <g fill="#ffd479" font-size="15" font-family="Consolas, 'DejaVu Sans Mono', monospace">
+    <text x="530" y="76">tipo</text>
+    <text x="530" y="119">idDaAplicacao</text>
+    <text x="530" y="147">linha1</text>
+    <text x="530" y="175">linha2 e grupo</text>
+    <text x="530" y="203">mostrarTempo</text>
+    <text x="530" y="229">imagemPequena</text>
+    <text x="530" y="259">imagemGrande</text>
+    <text x="530" y="294">botoes</text>
+  </g>
+  <text x="652" y="119" fill="#b9bcc6" font-size="14">(o nome vem do app)</text>
+  <text x="594" y="294" fill="#b9bcc6" font-size="14">(só as outras pessoas veem)</text>
+</svg>
